@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "@supabase/supabase-js": "^2.105.4",
+    "expo-updates": "^55.0.21",
+    "vite": "^8.0.11"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.14",
+    "typescript": "~5.9.2"
+  }
+}
