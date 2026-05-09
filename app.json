@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "398f5279-c249-4416-af41-b6b6f7c1945c"
+      }
+    },
+    "owner": "kingkaira",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/398f5279-c249-4416-af41-b6b6f7c1945c"
+    },
+    "android": {},
+    "ios": {}
+  }
+}
